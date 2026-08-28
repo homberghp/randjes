@@ -4,6 +4,7 @@ A simple Windows CMD + Perl script to use ImageMagick to add borders (randjes) a
 
 ## Prerequisties
 
+* You need [ImageMagick](https://imagemagick.org/download/#windows) installed.
 * You need a version of Perl. Tested with [Strawberry Perl](https://strawberryperl.com/). 
 
 ## Installation
